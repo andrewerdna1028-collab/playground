@@ -20,6 +20,6 @@ spring:
 logging:
   level:
     root: INFO
-    com.example.playground: DEBUG
+    "[com.example.playground]": DEBUG
   pattern:
     console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
