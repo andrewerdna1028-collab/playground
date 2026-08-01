@@ -1,0 +1,25 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+spring:
+  application:
+    name: playground
+  # 开发环境：禁用横幅以减少噪音（按需开启）
+  main:
+    banner-mode: console
+  devtools:
+    restart:
+      enabled: true
+
+# 日志配置
+logging:
+  level:
+    root: INFO
+    com.example.playground: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"

@@ -1,0 +1,13 @@
+# Maven 编译输出
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 系统
+.DS_Store
+
+# 日志
+*.log
